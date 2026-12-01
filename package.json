@@ -1,0 +1,14 @@
+{
+  "name": "university-courses-api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "setup": "node database/setup.js",
+    "seed": "node database/seed.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "5.1.0",
+    "sqlite3": "5.1.7"
+  }
+}
